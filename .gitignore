@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+
+# Next.js
+.next/
+
+# Build outputs
+dist/
+coverage/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
